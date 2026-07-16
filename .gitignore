@@ -1,0 +1,35 @@
+# Release binaries belong in GitHub Releases, not Git history.
+*.apk
+*.aab
+*.apks
+
+# Never publish signing material or secrets.
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+*.key
+*.properties
+.env
+.env.*
+
+# Never publish Android project sources from this repository.
+app/
+build/
+build-logic/
+gradle/
+.gradle/
+.idea/
+local.properties
+settings.gradle
+settings.gradle.kts
+build.gradle
+build.gradle.kts
+gradlew
+gradlew.bat
+
+# Local system files.
+.DS_Store
+Thumbs.db
+
